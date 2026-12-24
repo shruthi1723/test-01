@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "FluentSteps",
+    "slug": "fluent-steps",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F7F9FC",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "FluentSteps uses the microphone so you can record and review your speech practice privately on your device.",
+        "NSSpeechRecognitionUsageDescription": "FluentSteps uses speech recognition optionally to display recognized text during practice exercises."
+      }
+    },
+    "android": {
+      "permissions": [
+        "RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow FluentSteps to access your microphone so you can record and play back your speech practice locally on your device."
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}
